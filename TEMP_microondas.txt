@@ -1,0 +1,99 @@
+// MICROONDAS - 8 PERGUNTAS
+{
+  id: "microondas",
+  icon: "📡",
+  title: "Micro-ondas",
+  subtitle: "Não liga, não esquenta, faísca",
+  groupId: "eletrodomesticos",
+  questions: [
+    {
+      id: "mi1",
+      question: "O que está acontecendo com o micro-ondas?",
+      consciousnessLevel: "unconscious",
+      painAmplifier: "Faíscas no micro-ondas podem causar incêndio. Não use até resolver.",
+      options: [
+        { label: "Não esquenta a comida", riskPoints: 1, consciousnessScore: 5, frustrationIndicator: true },
+        { label: "Prato não gira", riskPoints: 1, consciousnessScore: 4, frustrationIndicator: false },
+        { label: "Faz faísca por dentro", riskPoints: 4, consciousnessScore: 9, frustrationIndicator: true },
+        { label: "Não liga de jeito nenhum", riskPoints: 2, consciousnessScore: 6, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "mi2",
+      question: "Tem cheiro de queimado?",
+      consciousnessLevel: "problem-aware",
+      painAmplifier: "Cheiro de queimado indica componente derretendo. Pode pegar fogo.",
+      options: [
+        { label: "Não", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Um pouco", riskPoints: 2, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Sim, forte", riskPoints: 4, consciousnessScore: 9, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "mi3",
+      question: "Há quanto tempo isso acontece?",
+      consciousnessLevel: "problem-aware",
+      painAmplifier: "Problemas elétricos em micro-ondas pioram rápido.",
+      options: [
+        { label: "Começou agora", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Alguns dias", riskPoints: 1, consciousnessScore: 6, frustrationIndicator: true },
+        { label: "Semanas", riskPoints: 2, consciousnessScore: 8, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "mi4",
+      question: "Você tentou usar mesmo assim?",
+      consciousnessLevel: "solution-aware",
+      painAmplifier: "Usar micro-ondas com defeito pode causar choque ou incêndio.",
+      options: [
+        { label: "Não, parei de usar", riskPoints: 0, consciousnessScore: 8, frustrationIndicator: false },
+        { label: "Usei algumas vezes", riskPoints: 2, consciousnessScore: 6, frustrationIndicator: true, previousAttempts: true },
+        { label: "Continuo usando", riskPoints: 4, consciousnessScore: 4, frustrationIndicator: true, previousAttempts: true },
+      ],
+    },
+    {
+      id: "mi5",
+      question: "O display/painel funciona?",
+      consciousnessLevel: "solution-aware",
+      painAmplifier: "Display apagado pode ser placa queimada.",
+      options: [
+        { label: "Sim, funciona normal", riskPoints: 0, consciousnessScore: 6, frustrationIndicator: false },
+        { label: "Funciona mas com falhas", riskPoints: 2, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Não funciona", riskPoints: 3, consciousnessScore: 8, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "mi6",
+      question: "Faz barulho diferente ao ligar?",
+      consciousnessLevel: "problem-aware",
+      painAmplifier: "Barulho estranho pode ser magnetron queimando.",
+      options: [
+        { label: "Não, barulho normal", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Barulho diferente leve", riskPoints: 2, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Barulho muito alto/estranho", riskPoints: 3, consciousnessScore: 9, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "mi7",
+      question: "Quanto você usa o micro-ondas?",
+      consciousnessLevel: "unconscious",
+      painAmplifier: "Ficar sem micro-ondas impacta sua rotina diária.",
+      options: [
+        { label: "Pouco, não é essencial", riskPoints: 0, consciousnessScore: 3, frustrationIndicator: false },
+        { label: "Bastante, uso todo dia", riskPoints: 0, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Muito, dependo dele", riskPoints: 1, consciousnessScore: 9, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "mi8",
+      question: "Se pudesse resolver isso hoje, quanto valeria?",
+      consciousnessLevel: "solution-aware",
+      painAmplifier: "Consertar pode custar 1/3 do preço de um novo.",
+      options: [
+        { label: "Até R$ 100 - deve ser simples", riskPoints: 0, consciousnessScore: 7, frustrationIndicator: false },
+        { label: "Até R$ 200 - quero resolver", riskPoints: 0, consciousnessScore: 9, frustrationIndicator: true },
+        { label: "Qualquer valor - preciso dele", riskPoints: 1, consciousnessScore: 10, frustrationIndicator: true },
+      ],
+    },
+  ],
+},

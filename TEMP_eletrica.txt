@@ -1,0 +1,101 @@
+// CATEGORIA ELÉTRICA - 8 PERGUNTAS COMPLETAS
+// Copiar e colar no lugar da categoria elétrica existente
+
+{
+  id: "eletrica",
+  icon: "⚡",
+  title: "Tomadas e Disjuntores",
+  subtitle: "Tomada, disjuntor, curto-circuito",
+  groupId: "casa",
+  questions: [
+    {
+      id: "e1",
+      question: "O que está acontecendo com a instalação elétrica?",
+      consciousnessLevel: "unconscious",
+      painAmplifier: "Problemas elétricos podem causar incêndio. Cada hora que passa aumenta o risco.",
+      options: [
+        { label: "Uma tomada parou de funcionar", riskPoints: 1, consciousnessScore: 4, frustrationIndicator: false },
+        { label: "Disjuntor cai toda hora", riskPoints: 2, consciousnessScore: 6, frustrationIndicator: true },
+        { label: "Cheiro de queimado ou faísca", riskPoints: 4, consciousnessScore: 9, frustrationIndicator: true },
+        { label: "Fios expostos ou derretidos", riskPoints: 5, consciousnessScore: 10, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "e2",
+      question: "Há quanto tempo isso está acontecendo?",
+      consciousnessLevel: "problem-aware",
+      painAmplifier: "Problemas elétricos que demoram tendem a piorar e podem causar curto-circuito geral.",
+      options: [
+        { label: "Acabou de acontecer agora", riskPoints: 1, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Já faz uns dias", riskPoints: 2, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Semanas, vem piorando", riskPoints: 3, consciousnessScore: 9, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "e3",
+      question: "Você já tentou mexer em algo?",
+      consciousnessLevel: "solution-aware",
+      painAmplifier: "Mexer em instalação elétrica sem conhecimento pode causar choque fatal ou incêndio.",
+      options: [
+        { label: "Não mexi em nada", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Desliguei o disjuntor", riskPoints: 0, consciousnessScore: 7, frustrationIndicator: false },
+        { label: "Tentei mexer nos fios", riskPoints: 3, consciousnessScore: 9, frustrationIndicator: true, previousAttempts: true },
+      ],
+    },
+    {
+      id: "e4",
+      question: "Quando o disjuntor cai, o que você faz?",
+      consciousnessLevel: "problem-aware",
+      painAmplifier: "Religar disjuntor sem identificar o problema pode queimar toda a instalação.",
+      options: [
+        { label: "Não cai / Não se aplica", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Religo e funciona por um tempo", riskPoints: 2, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Cai na hora que religo", riskPoints: 4, consciousnessScore: 9, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "e5",
+      question: "Você sente cheiro de queimado ou vê fumaça?",
+      consciousnessLevel: "unconscious",
+      painAmplifier: "Cheiro de queimado é sinal de fio derretendo. Isso pode causar incêndio a qualquer momento.",
+      options: [
+        { label: "Não, nenhum cheiro", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Às vezes sinto cheiro leve", riskPoints: 3, consciousnessScore: 8, frustrationIndicator: true },
+        { label: "Sim, cheiro forte ou fumaça", riskPoints: 5, consciousnessScore: 10, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "e6",
+      question: "Quantos aparelhos estão ligados na mesma tomada/extensão?",
+      consciousnessLevel: "solution-aware",
+      painAmplifier: "Sobrecarga é a principal causa de incêndio elétrico residencial.",
+      options: [
+        { label: "1 ou 2 aparelhos", riskPoints: 0, consciousnessScore: 6, frustrationIndicator: false },
+        { label: "3 a 5 aparelhos", riskPoints: 2, consciousnessScore: 7, frustrationIndicator: true },
+        { label: "Mais de 5 / Várias extensões", riskPoints: 4, consciousnessScore: 9, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "e7",
+      question: "A tomada ou fio está quente ao tocar?",
+      consciousnessLevel: "problem-aware",
+      painAmplifier: "Fio ou tomada quente indica sobrecarga iminente. Pode pegar fogo a qualquer momento.",
+      options: [
+        { label: "Não, temperatura normal", riskPoints: 0, consciousnessScore: 5, frustrationIndicator: false },
+        { label: "Morno/levemente quente", riskPoints: 3, consciousnessScore: 8, frustrationIndicator: true },
+        { label: "Muito quente", riskPoints: 5, consciousnessScore: 10, frustrationIndicator: true },
+      ],
+    },
+    {
+      id: "e8",
+      question: "Se pudesse resolver isso com segurança hoje, quanto valeria?",
+      consciousnessLevel: "solution-aware",
+      painAmplifier: "Um incêndio elétrico pode destruir tudo. Prevenção custa infinitamente menos.",
+      options: [
+        { label: "Até R$ 100 - parece simples", riskPoints: 0, consciousnessScore: 7, frustrationIndicator: false },
+        { label: "Até R$ 200 - quero segurança", riskPoints: 0, consciousnessScore: 9, frustrationIndicator: true },
+        { label: "Qualquer valor - é urgente", riskPoints: 1, consciousnessScore: 10, frustrationIndicator: true },
+      ],
+    },
+  ],
+},

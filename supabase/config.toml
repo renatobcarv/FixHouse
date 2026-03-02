@@ -1,0 +1,7 @@
+project_id = "rmvxftcvehhcuyutxtyo"
+
+[functions.reforma-ai]
+verify_jwt = false
+
+[functions.create-reforma-payment]
+verify_jwt = false
